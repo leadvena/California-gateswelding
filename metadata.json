@@ -1,0 +1,6 @@
+{
+  "name": "California Gates & Welding",
+  "description": "Custom steel gates, railings, mobile welding, and automatic gate installs in San Jose, CA.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
